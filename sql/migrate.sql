@@ -3,7 +3,7 @@ ALTER TABLE datas ADD COLUMN rule_code INTEGER DEFAULT 0;
 UPDATE datas
 SET rule_code = alias, alias = 0
 WHERE alias != 0
-    AND abs(id - alias) >= 20
+    AND abs(id - alias) >= 40
     AND (type & 0x4000) = 0;
 UPDATE datas SET rule_code = alias, alias = 0 WHERE id = 5405695;
 UPDATE datas SET rule_code = 13331639 WHERE alias = 6218704;
